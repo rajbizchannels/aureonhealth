@@ -163,7 +163,7 @@ export default function ContactView({ locale, t }: { locale: Locale; t: Dictiona
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-aureon-ocean mb-1">{t.phone}</h3>
-                    <p className="text-gray-600">+49 176 203 80707</p>
+                    <p className="text-gray-600">+49 176 203 80706</p>
                   </div>
                 </div>
 
@@ -456,7 +456,7 @@ export default function ContactView({ locale, t }: { locale: Locale; t: Dictiona
               {t.ctaPrimary}
             </a>
             <a
-              href="tel:+4917620380707"
+              href="tel:+4917620380706"
               className="bg-transparent text-white border-2 border-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-aureon-ocean transition-all duration-300"
             >
               {t.ctaSecondary}
