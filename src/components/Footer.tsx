@@ -67,12 +67,12 @@ export default function Footer({ locale }: { locale: Locale }) {
             <ul className="space-y-2 text-gray-200 text-sm">
               <li>
                 <a href="mailto:info@aureoncare.tech" className="hover:text-aureon-amber transition-colors">
-                  info@aureoncare.tech
+                  info@aureoncare.tech, info@rajtech.in
                 </a>
               </li>
               <li>
-                <a href="tel:+4917620380707" className="hover:text-aureon-amber transition-colors">
-                  +49 176 203 80707
+                <a href="tel:+4917620380706" className="hover:text-aureon-amber transition-colors">
+                  +49 176 203 80706
                 </a>
               </li>
               <li>97816 Lohr am Main</li>
