@@ -599,7 +599,7 @@ export const en = {
     },
     {
       q: 'Which languages does AureonCare support?',
-      a: 'AureonCare is available in 8 languages: English, German, French, Spanish, Portuguese, Chinese, Arabic and Hindi.',
+      a: 'AureonCare is available in 5 languages: English, German, French, Spanish, and Arabic.',
     },
     {
       q: 'Does AureonCare offer telehealth?',
