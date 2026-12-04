@@ -160,7 +160,7 @@ export const en = {
         hook: 'Care that meets patients',
         highlight: 'where they are.',
         body: 'A patient portal and secure video visits keep patients connected between appointments, in their own language.',
-        features: ['Patient portal for records & prescriptions', 'Secure telehealth video visits', 'Available in 8 languages'],
+        features: ['Patient portal for records & prescriptions', 'Secure telehealth video visits', 'Available in 5 languages'],
         cta: { label: 'See the patient experience', href: site.bookingUrl },
         secondary: { label: 'Explore the platform', href: '/product' },
       },
