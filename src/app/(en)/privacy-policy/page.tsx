@@ -3,7 +3,7 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   title: 'Privacy Policy',
   description:
-    'AureonCare Privacy Policy — GDPR and HIPAA compliant data protection notice for our healthcare technology platform.',
+    'RAJ Technologies Privacy Policy — GDPR and HIPAA compliant data protection notice for our healthcare technology platform.',
   path: '/privacy-policy',
 })
 
@@ -38,11 +38,11 @@ export default function PrivacyPolicyPage() {
               and its implementing regulations is:
             </p>
             <div className="mt-4 p-5 bg-gray-50 rounded-xl border border-gray-200 text-sm">
-              <p className="font-semibold text-aureon-blue text-base">AureonCare</p>
+              <p className="font-semibold text-aureon-blue text-base">RAJ Technologies</p>
               <p>97816 Lohr am Main</p>
               <p>Bavaria (Bayern), Germany</p>
               <p className="mt-2">Email: <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">info@aureoncare.tech</a></p>
-              <p>Phone: <a href="tel:+4917620380707" className="text-aureon-ocean underline">+49 176 203 80707</a></p>
+              <p>Phone: <a href="tel:+4917620380706" className="text-aureon-ocean underline">+49 176 203 80706</a></p>
             </div>
             <p className="mt-3">
               For all privacy-related enquiries please contact our Data Protection Officer (DPO)
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">2. Scope of This Policy</h2>
             <p>
               This Privacy Policy applies to all personal data and protected health information
-              (PHI) processed by AureonCare through:
+              (PHI) processed by RAJ Technologies through:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>Our website at <span className="font-medium">aureoncare.tech</span> and all sub-domains.</li>
@@ -90,8 +90,8 @@ export default function PrivacyPolicyPage() {
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">3.3 Protected Health Information (PHI)</h3>
             <p>
-              Where a healthcare provider uses AureonCare as a Business Associate (as defined in
-              45 CFR §160.103), AureonCare may process PHI on behalf of the provider. PHI
+              Where a healthcare provider uses RAJ Technologies as a Business Associate (as defined in
+              45 CFR §160.103), RAJ Technologies may process PHI on behalf of the provider. PHI
               includes, but is not limited to:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
@@ -101,7 +101,7 @@ export default function PrivacyPolicyPage() {
               <li>Electronic health records (EHR) and e-prescriptions.</li>
             </ul>
             <p className="mt-2 text-sm text-gray-500 italic">
-              AureonCare processes PHI solely as instructed by the covered entity under a signed
+              RAJ Technologies processes PHI solely as instructed by the covered entity under a signed
               Business Associate Agreement (BAA). Patients wishing to exercise rights over their
               PHI should contact their healthcare provider directly.
             </p>
@@ -152,7 +152,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">5. HIPAA Compliance</h2>
             <p>
-              AureonCare implements and maintains administrative, physical, and technical
+              RAJ Technologies implements and maintains administrative, physical, and technical
               safeguards required by the HIPAA Security Rule (45 CFR Part 164, Subpart C) and
               complies with the HIPAA Privacy Rule (45 CFR Part 164, Subpart E):
             </p>
@@ -185,7 +185,7 @@ export default function PrivacyPolicyPage() {
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">5.4 Breach Notification</h3>
             <p>
-              In the event of a breach of unsecured PHI, AureonCare will notify affected covered
+              In the event of a breach of unsecured PHI, RAJ Technologies will notify affected covered
               entities without unreasonable delay and no later than 60 calendar days after
               discovery, in accordance with 45 CFR §164.410. Covered entities remain responsible
               for notifying individuals and, where applicable, the U.S. Department of Health &amp;
@@ -252,7 +252,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">8. International Data Transfers</h2>
             <p>
               Where personal data is transferred outside the European Economic Area (EEA),
-              AureonCare relies on one or more of the following transfer mechanisms:
+              RAJ Technologies relies on one or more of the following transfer mechanisms:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>European Commission adequacy decisions (Art. 45 GDPR).</li>
@@ -358,7 +358,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <p className="mt-3">
               You also have the right to lodge a complaint with the competent supervisory
-              authority. For AureonCare, the lead supervisory authority is:
+              authority. For RAJ Technologies, the lead supervisory authority is:
             </p>
             <div className="mt-3 p-4 bg-gray-50 rounded-lg border border-gray-200 text-sm">
               <p className="font-semibold text-aureon-blue">Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)</p>
@@ -374,7 +374,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">12. Patient Rights under HIPAA</h2>
             <p>
-              As a Business Associate, AureonCare supports covered entities in fulfilling the
+              As a Business Associate, RAJ Technologies supports covered entities in fulfilling the
               following patient rights under HIPAA (45 CFR §164.520–528):
             </p>
             <ul className="list-disc list-inside mt-2 space-y-2">
@@ -387,7 +387,7 @@ export default function PrivacyPolicyPage() {
             </ul>
             <p className="mt-3 text-sm">
               Patients should direct all HIPAA rights requests to their healthcare provider.
-              AureonCare will assist covered entities in responding to such requests as required
+              RAJ Technologies will assist covered entities in responding to such requests as required
               by the applicable BAA.
             </p>
           </div>
@@ -396,7 +396,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">13. Data Security</h2>
             <p>
-              AureonCare implements industry-standard technical and organisational measures
+              RAJ Technologies implements industry-standard technical and organisational measures
               (TOMs) to protect personal data and PHI against unauthorised access, alteration,
               disclosure, or destruction:
             </p>
@@ -462,7 +462,7 @@ export default function PrivacyPolicyPage() {
               data processing activities, please contact:
             </p>
             <div className="mt-4 p-5 bg-gradient-to-r from-aureon-ocean/10 to-aureon-blue/10 rounded-xl border border-aureon-ocean/20">
-              <p className="font-semibold text-aureon-blue">AureonCare — Data Protection</p>
+              <p className="font-semibold text-aureon-blue">RAJ Technologies — Data Protection</p>
               <p className="text-sm mt-1">97816 Lohr am Main, Bavaria, Germany</p>
               <p className="text-sm mt-1">
                 Email:{' '}
@@ -472,8 +472,8 @@ export default function PrivacyPolicyPage() {
               </p>
               <p className="text-sm">
                 Phone:{' '}
-                <a href="tel:+4917620380707" className="text-aureon-ocean underline">
-                  +49 176 203 80707
+                <a href="tel:+4917620380706" className="text-aureon-ocean underline">
+                  +49 176 203 80706
                 </a>
               </p>
             </div>
