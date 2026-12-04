@@ -4,7 +4,7 @@ import Link from 'next/link'
 export const metadata = pageMetadata({
   title: 'Terms of Service',
   description:
-    'AureonCare Terms of Service — the legal agreement governing use of our healthcare technology platform.',
+    'RAJ Technologies Terms of Service — the legal agreement governing use of our healthcare technology platform.',
   path: '/terms-of-service',
 })
 
@@ -34,8 +34,8 @@ export default function TermsOfServicePage() {
             <p className="font-semibold text-aureon-blue mb-2">Important Notice</p>
             <p>
               These Terms of Service (&quot;Terms&quot;) constitute a legally binding agreement between you
-              (&quot;Customer&quot;, &quot;User&quot;, or &quot;you&quot;) and <strong>AureonCare</strong>, 97816 Lohr am Main,
-              Bavaria, Germany (&quot;AureonCare&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;). If you are accepting on
+              (&quot;Customer&quot;, &quot;User&quot;, or &quot;you&quot;) and <strong>RAJ Technologies</strong>, 97816 Lohr am Main,
+              Bavaria, Germany (&quot;RAJ Technologies&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;). If you are accepting on
               behalf of an organisation, you represent and warrant that you have authority to bind
               that organisation.
             </p>
@@ -48,11 +48,11 @@ export default function TermsOfServicePage() {
               {[
                 ['"Services"', 'The AureonCare SaaS platform, website (aureoncare.tech), APIs, documentation, and any related products or features.'],
                 ['"Account"', 'A registered account granting access to the Services.'],
-                ['"Customer"', 'A healthcare provider, clinic, or organisation that enters into a subscription agreement with AureonCare.'],
+                ['"Customer"', 'A healthcare provider, clinic, or organisation that enters into a subscription agreement with RAJ Technologies.'],
                 ['"User"', 'Any individual authorised by a Customer to access the Services.'],
                 ['"Content"', 'All data, text, files, and information uploaded to or created in the Services.'],
                 ['"PHI"', 'Protected Health Information as defined under HIPAA (45 CFR §160.103).'],
-                ['"BAA"', 'Business Associate Agreement executed between AureonCare and a covered entity.'],
+                ['"BAA"', 'Business Associate Agreement executed between RAJ Technologies and a covered entity.'],
                 ['"Subscription"', 'The paid licence to access and use the Services for a defined period.'],
               ].map(([term, def]) => (
                 <li key={term} className="flex gap-2 text-sm">
@@ -103,11 +103,11 @@ export default function TermsOfServicePage() {
               <li>Maintain and promptly update your account information.</li>
               <li>Keep your password and access credentials confidential.</li>
               <li>Enable multi-factor authentication (MFA) where offered and required by your organisation&apos;s security policy.</li>
-              <li>Immediately notify AureonCare of any unauthorised use of your Account at <a href="mailto:security@aureoncare.tech" className="text-aureon-ocean underline">security@aureoncare.tech</a>.</li>
+              <li>Immediately notify RAJ Technologies of any unauthorised use of your Account at <a href="mailto:security@aureoncare.tech" className="text-aureon-ocean underline">security@aureoncare.tech</a>.</li>
               <li>Accept responsibility for all activities that occur under your Account.</li>
             </ul>
             <p className="mt-3">
-              AureonCare reserves the right to suspend or terminate any Account that it
+              RAJ Technologies reserves the right to suspend or terminate any Account that it
               reasonably believes has been compromised or used in violation of these Terms.
             </p>
           </div>
@@ -118,7 +118,7 @@ export default function TermsOfServicePage() {
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">5.1 Subscription Plans</h3>
             <p>
-              AureonCare offers various subscription plans as described on our pricing page. Plan
+              RAJ Technologies offers various subscription plans as described on our pricing page. Plan
               features, limits, and fees are subject to change with 30 days&apos; prior notice to
               existing Customers.
             </p>
@@ -142,7 +142,7 @@ export default function TermsOfServicePage() {
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">5.4 Free Trials</h3>
             <p>
-              AureonCare may offer free trial periods at its discretion. At the end of the trial,
+              RAJ Technologies may offer free trial periods at its discretion. At the end of the trial,
               your subscription will automatically convert to a paid plan unless cancelled before
               the trial end date. Credit card details may be required to start a trial.
             </p>
@@ -156,7 +156,7 @@ export default function TermsOfServicePage() {
             <p>
               If you are a HIPAA Covered Entity (as defined in 45 CFR §160.103) or a Business
               Associate that will use the Services to create, receive, maintain, or transmit PHI,
-              you must execute a Business Associate Agreement (BAA) with AureonCare prior to
+              you must execute a Business Associate Agreement (BAA) with RAJ Technologies prior to
               transmitting any PHI. Use of the Services to process PHI without a signed BAA is
               strictly prohibited and constitutes a material breach of these Terms.
             </p>
@@ -173,7 +173,7 @@ export default function TermsOfServicePage() {
               <li>Comply with all applicable HIPAA Privacy and Security Rules.</li>
               <li>Obtain all necessary patient authorisations and consents for data processing.</li>
               <li>Ensure Users are trained on HIPAA obligations before accessing PHI.</li>
-              <li>Promptly notify AureonCare of any suspected security incidents involving PHI.</li>
+              <li>Promptly notify RAJ Technologies of any suspected security incidents involving PHI.</li>
               <li>Implement access controls to limit PHI access to authorised personnel only.</li>
             </ul>
 
@@ -190,7 +190,7 @@ export default function TermsOfServicePage() {
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">7.1 Data Processing Agreement</h3>
             <p>
-              Where AureonCare processes personal data on behalf of a Customer as a data
+              Where RAJ Technologies processes personal data on behalf of a Customer as a data
               processor within the meaning of Art. 4(8) GDPR, the parties shall enter into a
               Data Processing Agreement (DPA) compliant with Art. 28 GDPR. The DPA forms an
               integral part of these Terms and is available at{' '}
@@ -221,7 +221,7 @@ export default function TermsOfServicePage() {
               <li>Violate any applicable law, regulation, or third-party rights.</li>
               <li>Upload, transmit, or store any unlawful, harmful, defamatory, or fraudulent content.</li>
               <li>Attempt to gain unauthorised access to any system, network, or account.</li>
-              <li>Conduct penetration testing, vulnerability scanning, or security audits without prior written consent from AureonCare.</li>
+              <li>Conduct penetration testing, vulnerability scanning, or security audits without prior written consent from RAJ Technologies.</li>
               <li>Introduce viruses, malware, or any other malicious code.</li>
               <li>Reverse-engineer, decompile, or disassemble any part of the Services.</li>
               <li>Scrape, crawl, or use automated means to extract data from the Services.</li>
@@ -239,18 +239,18 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">9. Intellectual Property Rights</h2>
 
-            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">9.1 AureonCare IP</h3>
+            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">9.1 RAJ Technologies IP</h3>
             <p>
               The Services, including all software, algorithms, interfaces, content,
-              documentation, trademarks, and trade secrets, are owned by AureonCare or its
+              documentation, trademarks, and trade secrets, are owned by RAJ Technologies or its
               licensors and are protected by applicable intellectual property laws. Nothing in
-              these Terms grants you any rights in or to AureonCare&apos;s IP except as expressly
+              these Terms grants you any rights in or to RAJ Technologies&apos;s IP except as expressly
               provided.
             </p>
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">9.2 Licence to Use Services</h3>
             <p>
-              Subject to these Terms and payment of applicable fees, AureonCare grants you a
+              Subject to these Terms and payment of applicable fees, RAJ Technologies grants you a
               limited, non-exclusive, non-transferable, revocable licence to access and use the
               Services for your internal healthcare operations during your Subscription term.
             </p>
@@ -258,15 +258,15 @@ export default function TermsOfServicePage() {
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">9.3 Customer Content</h3>
             <p>
               You retain all intellectual property rights in Content you upload to the Services.
-              You grant AureonCare a limited licence to host, store, process, and display your
-              Content solely to provide the Services to you. AureonCare will not use your Content
+              You grant RAJ Technologies a limited licence to host, store, process, and display your
+              Content solely to provide the Services to you. RAJ Technologies will not use your Content
               (including PHI) for any other purpose without your consent.
             </p>
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">9.4 Feedback</h3>
             <p>
-              If you provide AureonCare with feedback, suggestions, or ideas regarding the
-              Services, you grant AureonCare a perpetual, worldwide, royalty-free licence to use
+              If you provide RAJ Technologies with feedback, suggestions, or ideas regarding the
+              Services, you grant RAJ Technologies a perpetual, worldwide, royalty-free licence to use
               such feedback without restriction and without any obligation to compensate you.
             </p>
           </div>
@@ -293,7 +293,7 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">11. Service Availability and Uptime</h2>
             <p>
-              AureonCare targets a monthly uptime of <strong>99.9%</strong> for the core platform,
+              RAJ Technologies targets a monthly uptime of <strong>99.9%</strong> for the core platform,
               excluding scheduled maintenance windows. Scheduled maintenance will be communicated
               at least 48 hours in advance via email and/or in-app notification and will be
               performed during low-usage periods where practicable.
@@ -311,7 +311,7 @@ export default function TermsOfServicePage() {
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">12. Warranties and Disclaimers</h2>
 
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">12.1 AureonCare Warranties</h3>
-            <p>AureonCare warrants that:</p>
+            <p>RAJ Technologies warrants that:</p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>The Services will perform materially as described in the documentation.</li>
               <li>It will implement and maintain appropriate security measures as described in the Privacy Policy and BAA.</li>
@@ -322,13 +322,13 @@ export default function TermsOfServicePage() {
             <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 text-sm">
               <p>
                 THE SERVICES ARE PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot;. TO THE MAXIMUM EXTENT
-                PERMITTED BY APPLICABLE LAW, AUREONCARE DISCLAIMS ALL OTHER WARRANTIES, EXPRESS
+                PERMITTED BY APPLICABLE LAW, RAJ Technologies DISCLAIMS ALL OTHER WARRANTIES, EXPRESS
                 OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
                 PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
               </p>
               <p className="mt-2">
                 THE SERVICES ARE NOT A SUBSTITUTE FOR PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS,
-                OR TREATMENT. AUREONCARE DOES NOT PROVIDE MEDICAL ADVICE. CLINICAL DECISIONS
+                OR TREATMENT. RAJ Technologies DOES NOT PROVIDE MEDICAL ADVICE. CLINICAL DECISIONS
                 REMAIN THE SOLE RESPONSIBILITY OF LICENSED HEALTHCARE PROFESSIONALS.
               </p>
             </div>
@@ -339,16 +339,16 @@ export default function TermsOfServicePage() {
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">13. Limitation of Liability</h2>
             <div className="p-4 bg-gray-50 rounded-lg border border-gray-200 text-sm">
               <p>
-                TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL AUREONCARE
+                TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL RAJ Technologies
                 BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
                 DAMAGES, INCLUDING LOSS OF PROFITS, DATA, GOODWILL, OR BUSINESS INTERRUPTION,
                 ARISING OUT OF OR IN CONNECTION WITH THESE TERMS OR USE OF THE SERVICES, EVEN IF
                 ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
               </p>
               <p className="mt-2">
-                AUREONCARE&apos;S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR IN CONNECTION WITH
+                RAJ Technologies&apos;S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR IN CONNECTION WITH
                 THESE TERMS SHALL NOT EXCEED THE GREATER OF (A) THE FEES PAID BY YOU TO
-                AUREONCARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM OR (B) €500 EUR.
+                RAJ Technologies IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM OR (B) €500 EUR.
               </p>
             </div>
             <p className="mt-3 text-sm">
@@ -363,7 +363,7 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">14. Indemnification</h2>
             <p>
-              You agree to defend, indemnify, and hold harmless AureonCare and its officers,
+              You agree to defend, indemnify, and hold harmless RAJ Technologies and its officers,
               directors, employees, contractors, and agents from and against any claims,
               damages, liabilities, costs, and expenses (including reasonable legal fees) arising
               out of or in connection with:
@@ -398,13 +398,13 @@ export default function TermsOfServicePage() {
               prepaid Subscription unless required by law.
             </p>
 
-            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">15.3 Termination by AureonCare</h3>
+            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">15.3 Termination by RAJ Technologies</h3>
             <p>
-              AureonCare may suspend or terminate your access immediately upon written notice if:
+              RAJ Technologies may suspend or terminate your access immediately upon written notice if:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>You materially breach these Terms and fail to cure within 30 days of notice.</li>
-              <li>You use the Services in a manner that poses a risk to AureonCare, other customers, or third parties.</li>
+              <li>You use the Services in a manner that poses a risk to RAJ Technologies, other customers, or third parties.</li>
               <li>You become insolvent, enter bankruptcy, or cease operations.</li>
               <li>Required by law or regulatory authority.</li>
             </ul>
@@ -414,7 +414,7 @@ export default function TermsOfServicePage() {
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>All licences granted under these Terms cease immediately.</li>
               <li>You must cease all use of the Services.</li>
-              <li>AureonCare will provide a data export window of 30 days for you to retrieve your Content, after which data will be deleted per Section 16.</li>
+              <li>RAJ Technologies will provide a data export window of 30 days for you to retrieve your Content, after which data will be deleted per Section 16.</li>
               <li>Sections that by their nature survive termination shall survive (including confidentiality, IP rights, limitation of liability, and governing law).</li>
             </ul>
           </div>
@@ -423,12 +423,12 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">16. Data Return and Deletion</h2>
             <p>
-              Upon written request received within 30 days of termination, AureonCare will
+              Upon written request received within 30 days of termination, RAJ Technologies will
               provide an export of your Content in a standard machine-readable format (CSV, JSON,
               or HL7 FHIR where applicable).
             </p>
             <p className="mt-3">
-              After the 30-day export window, AureonCare will securely delete or anonymise your
+              After the 30-day export window, RAJ Technologies will securely delete or anonymise your
               Content in accordance with NIST SP 800-88 and DIN 66399, unless retention is
               required by law (e.g., HIPAA 6-year retention, German tax law). Written
               confirmation of deletion can be provided upon request.
@@ -440,9 +440,9 @@ export default function TermsOfServicePage() {
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">17. Third-Party Services and Integrations</h2>
             <p>
               The Services may integrate with or allow access to third-party services and
-              applications. AureonCare does not control and is not responsible for third-party
+              applications. RAJ Technologies does not control and is not responsible for third-party
               services. Your use of any third-party service is subject to that provider&apos;s own
-              terms and privacy policy. AureonCare shall not be liable for any harm caused by
+              terms and privacy policy. RAJ Technologies shall not be liable for any harm caused by
               third-party services.
             </p>
           </div>
@@ -484,7 +484,7 @@ export default function TermsOfServicePage() {
             <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">19.3 EU Online Dispute Resolution</h3>
             <p>
               Pursuant to Regulation (EU) No. 524/2013, the European Commission provides an
-              Online Dispute Resolution (ODR) platform. AureonCare is not obliged to participate
+              Online Dispute Resolution (ODR) platform. RAJ Technologies is not obliged to participate
               in ODR proceedings but will consider requests submitted via the ODR platform in
               good faith. Our email for ODR purposes is:{' '}
               <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">
@@ -508,7 +508,7 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">20. Changes to These Terms</h2>
             <p>
-              AureonCare may update these Terms from time to time. We will notify you of
+              RAJ Technologies may update these Terms from time to time. We will notify you of
               material changes at least <strong>30 days before</strong> the effective date by:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
@@ -536,10 +536,10 @@ export default function TermsOfServicePage() {
                 <span className="font-semibold">Waiver:</span> Failure to enforce any provision of these Terms does not constitute a waiver of the right to enforce it in the future.
               </li>
               <li>
-                <span className="font-semibold">Assignment:</span> You may not assign or transfer your rights under these Terms without AureonCare&apos;s prior written consent. AureonCare may assign these Terms in connection with a merger, acquisition, or sale of assets, with 30 days&apos; notice.
+                <span className="font-semibold">Assignment:</span> You may not assign or transfer your rights under these Terms without RAJ Technologies&apos;s prior written consent. RAJ Technologies may assign these Terms in connection with a merger, acquisition, or sale of assets, with 30 days&apos; notice.
               </li>
               <li>
-                <span className="font-semibold">Notices:</span> Notices to AureonCare must be sent by email to <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">info@aureoncare.tech</a> with confirmation by registered letter to 97816 Lohr am Main, Bavaria, Germany.
+                <span className="font-semibold">Notices:</span> Notices to RAJ Technologies must be sent by email to <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">info@aureoncare.tech</a> with confirmation by registered letter to 97816 Lohr am Main, Bavaria, Germany.
               </li>
               <li>
                 <span className="font-semibold">Language:</span> These Terms are written in English. In case of conflict between an English version and any translation, the English version prevails.
@@ -554,7 +554,7 @@ export default function TermsOfServicePage() {
               For questions about these Terms or to report violations, please contact:
             </p>
             <div className="mt-4 p-5 bg-gradient-to-r from-aureon-ocean/10 to-aureon-blue/10 rounded-xl border border-aureon-ocean/20">
-              <p className="font-semibold text-aureon-blue">AureonCare — Legal</p>
+              <p className="font-semibold text-aureon-blue">RAJ Technologies — Legal</p>
               <p className="text-sm mt-1">97816 Lohr am Main, Bavaria, Germany</p>
               <p className="text-sm mt-1">
                 Email:{' '}
