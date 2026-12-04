@@ -29,7 +29,7 @@ export default function Footer({ locale }: { locale: Locale }) {
               <a href="https://www.linkedin.com/company/aureoncare" aria-label="LinkedIn" className="hover:text-aureon-amber transition-colors">
                 <FaLinkedin size={24} />
               </a>
-              <a href="https://www.instagram.com/aureoncare" aria-label="Instagram" className="hover:text-aureon-amber transition-colors">
+              <a href="https://www.instagram.com/RAJ Technologies" aria-label="Instagram" className="hover:text-aureon-amber transition-colors">
                 <FaInstagram size={24} />
               </a>
               <a href="https://www.youtube.com/@aureoncare" aria-label="YouTube" className="hover:text-aureon-amber transition-colors">
@@ -84,7 +84,7 @@ export default function Footer({ locale }: { locale: Locale }) {
         <div className="border-t border-aureon-teal/30 mt-8 pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-gray-300 text-sm">
             <p>
-              &copy; {new Date().getFullYear()} AureonCare. {f.rights}
+              &copy; {new Date().getFullYear()} RAJ Technologies. {f.rights}
             </p>
             <div className="flex gap-6">
               {/* Legal pages are English only */}
