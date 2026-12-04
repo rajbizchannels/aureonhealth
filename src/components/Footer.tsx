@@ -67,7 +67,7 @@ export default function Footer({ locale }: { locale: Locale }) {
             <ul className="space-y-2 text-gray-200 text-sm">
               <li>
                 <a href="mailto:info@aureoncare.tech" className="hover:text-aureon-amber transition-colors">
-                  info@aureoncare.tech, info@rajtech.in
+                  info@aureoncare.tech
                 </a>
               </li>
               <li>
