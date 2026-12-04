@@ -35,7 +35,7 @@ export default function ProductView({ locale }: { locale: Locale }) {
     operatingSystem: 'Web browser',
     featureList: locale === 'en' ? englishFeatures : p.features.map((f) => `${f.title}: ${f.description}`),
     audience: audiences.map((a) => ({ '@type': 'Audience', audienceType: a })),
-    availableLanguage: ['English', 'German', 'French', 'Spanish', 'Portuguese', 'Chinese', 'Arabic', 'Hindi'],
+    availableLanguage: ['English', 'German', 'French', 'Spanish', 'Arabic'],
     image: site.logo,
     publisher: { '@id': organizationId },
   }
