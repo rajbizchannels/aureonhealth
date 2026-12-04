@@ -12,8 +12,8 @@ export const site = {
   description:
     'AureonCare is an all-in-one healthcare practice management platform for private practices, multi-specialty clinics and healthcare groups. It combines electronic health records (EHR), appointment scheduling with reminders and waitlists, e-prescribing with interaction checks, telehealth video visits, a patient portal, claims and revenue cycle management, analytics and CRM in a single system. It supports FHIR R4 and HL7 interoperability, role-based access control, 8 languages, and runs in the cloud or on-premises. AureonCare is based in Lohr am Main, Bavaria, Germany.',
   email: 'info@aureoncare.tech',
-  phone: '+49 176 203 80707',
-  phoneE164: '+4917620380707',
+  phone: '+49 176 203 80706',
+  phoneE164: '+4917620380706',
   address: {
     locality: 'Lohr am Main',
     postalCode: '97816',
@@ -54,7 +54,7 @@ export const features = [
   'FHIR R4 and HL7 interoperability',
   'Role-based access control with granular permissions',
   'GDPR and HIPAA ready security',
-  'Available in 8 languages (English, German, French, Spanish, Portuguese, Chinese, Arabic, Hindi)',
+  'Available in 5 languages (English, German, French, Spanish, Arabic)',
   'Cloud-based or on-premises deployment',
 ]
 
