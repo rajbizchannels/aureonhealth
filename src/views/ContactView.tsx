@@ -184,7 +184,8 @@ export default function ContactView({ locale, t }: { locale: Locale; t: Dictiona
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-aureon-ocean mb-1">{t.address}</h3>
-                    {/*<p className="text-gray-600">Ostlandstr 35</p>*/}
+                    <p className="text-gray-600">Ostlandstr. 35</p>
+                    <p className="text-gray-600">RAJ Technologies</p>
                     <p className="text-gray-600">97816 Lohr am Main</p>
                     <p className="text-gray-600">{t.country}</p>
                   </div>

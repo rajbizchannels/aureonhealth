@@ -39,6 +39,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="mt-4 p-5 bg-gray-50 rounded-xl border border-gray-200 text-sm">
               <p className="font-semibold text-aureon-blue text-base">RAJ Technologies</p>
+              <p>Ostlandstr. 35</p>
               <p>97816 Lohr am Main</p>
               <p>Bavaria (Bayern), Germany</p>
               <p className="mt-2">Email: <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">info@aureoncare.tech</a></p>
@@ -463,7 +464,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="mt-4 p-5 bg-gradient-to-r from-aureon-ocean/10 to-aureon-blue/10 rounded-xl border border-aureon-ocean/20">
               <p className="font-semibold text-aureon-blue">RAJ Technologies — Data Protection</p>
-              <p className="text-sm mt-1">97816 Lohr am Main, Bavaria, Germany</p>
+              <p className="text-sm mt-1">Ostlandstr. 35, 97816 Lohr am Main, Bavaria, Germany</p>
               <p className="text-sm mt-1">
                 Email:{' '}
                 <a href="mailto:privacy@aureoncare.tech" className="text-aureon-ocean underline">

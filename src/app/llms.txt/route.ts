@@ -15,6 +15,7 @@ export function GET() {
 ${site.description}
 
 Tagline: ${site.tagline}
+Company: ${site.company} (developer of ${site.name})
 Website: ${SITE_URL}
 Contact: ${site.email} · ${site.phone}
 Location: ${site.address.postalCode} ${site.address.locality}, ${site.address.region}, Germany

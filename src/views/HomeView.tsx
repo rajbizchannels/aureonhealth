@@ -124,10 +124,10 @@ export default function HomeView({ locale }: { locale: Locale }) {
             {h.connect.cta} <FaArrowRight />
           </Link>
           <div className="mt-10 grid gap-4 text-left sm:grid-cols-3">
-            <a href="tel:+4917620380707" className="flex items-center gap-3 rounded-2xl bg-white/10 p-4 text-white hover:bg-white/20">
+            <a href={`tel:${site.phoneE164}`} className="flex items-center gap-3 rounded-2xl bg-white/10 p-4 text-white hover:bg-white/20">
               <FaPhoneAlt className="text-aureon-amber" />
               <span>
-                <span className="block text-sm text-gray-300">{h.connect.call}</span>+49 176 203 80707
+                <span className="block text-sm text-gray-300">{h.connect.call}</span>{site.phone}
               </span>
             </a>
             <a href="mailto:info@aureoncare.tech" className="flex items-center gap-3 rounded-2xl bg-white/10 p-4 text-white hover:bg-white/20">

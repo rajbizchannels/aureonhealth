@@ -244,7 +244,7 @@ export default function TermsOfServicePage() {
               The Services, including all software, algorithms, interfaces, content,
               documentation, trademarks, and trade secrets, are owned by RAJ Technologies or its
               licensors and are protected by applicable intellectual property laws. Nothing in
-              these Terms grants you any rights in or to RAJ Technologies&apos;s IP except as expressly
+              these Terms grants you any rights in or to RAJ Technologies&apos; IP except as expressly
               provided.
             </p>
 
@@ -310,7 +310,7 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-aureon-blue mb-3">12. Warranties and Disclaimers</h2>
 
-            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">12.1 AureonCare Warranties</h3>
+            <h3 className="text-lg font-semibold text-aureon-ocean mt-4 mb-2">12.1 RAJ Technologies Warranties</h3>
             <p>RAJ Technologies warrants that:</p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>The Services will perform materially as described in the documentation.</li>
@@ -346,7 +346,7 @@ export default function TermsOfServicePage() {
                 ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
               </p>
               <p className="mt-2">
-                RAJ Technologies&apos;S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR IN CONNECTION WITH
+                RAJ TECHNOLOGIES&apos; TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR IN CONNECTION WITH
                 THESE TERMS SHALL NOT EXCEED THE GREATER OF (A) THE FEES PAID BY YOU TO
                 RAJ Technologies IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM OR (B) €500 EUR.
               </p>
@@ -536,7 +536,7 @@ export default function TermsOfServicePage() {
                 <span className="font-semibold">Waiver:</span> Failure to enforce any provision of these Terms does not constitute a waiver of the right to enforce it in the future.
               </li>
               <li>
-                <span className="font-semibold">Assignment:</span> You may not assign or transfer your rights under these Terms without RAJ Technologies&apos;s prior written consent. RAJ Technologies may assign these Terms in connection with a merger, acquisition, or sale of assets, with 30 days&apos; notice.
+                <span className="font-semibold">Assignment:</span> You may not assign or transfer your rights under these Terms without RAJ Technologies&apos; prior written consent. RAJ Technologies may assign these Terms in connection with a merger, acquisition, or sale of assets, with 30 days&apos; notice.
               </li>
               <li>
                 <span className="font-semibold">Notices:</span> Notices to RAJ Technologies must be sent by email to <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">info@aureoncare.tech</a> with confirmation by registered letter to 97816 Lohr am Main, Bavaria, Germany.
@@ -555,7 +555,7 @@ export default function TermsOfServicePage() {
             </p>
             <div className="mt-4 p-5 bg-gradient-to-r from-aureon-ocean/10 to-aureon-blue/10 rounded-xl border border-aureon-ocean/20">
               <p className="font-semibold text-aureon-blue">RAJ Technologies — Legal</p>
-              <p className="text-sm mt-1">97816 Lohr am Main, Bavaria, Germany</p>
+              <p className="text-sm mt-1">Ostlandstr. 35, 97816 Lohr am Main, Bavaria, Germany</p>
               <p className="text-sm mt-1">
                 Email:{' '}
                 <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">
