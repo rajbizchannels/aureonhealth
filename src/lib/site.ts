@@ -5,12 +5,13 @@
 export const SITE_URL = 'https://www.aureoncare.tech'
 
 export const site = {
-  name: 'AureonCare',
+  name: 'AureonCare', // the product
+  company: 'RAJ Technologies', // the company that makes it
   tagline: 'Health | Efficiency | Growth',
   shortDescription:
     'AureonCare is an all-in-one practice management platform for clinics: electronic health records, scheduling, e-prescribing, telehealth, patient portal and revenue cycle management in one system.',
   description:
-    'AureonCare is an all-in-one healthcare practice management platform for private practices, multi-specialty clinics and healthcare groups. It combines electronic health records (EHR), appointment scheduling with reminders and waitlists, e-prescribing with interaction checks, telehealth video visits, a patient portal, claims and revenue cycle management, analytics and CRM in a single system. It supports FHIR R4 and HL7 interoperability, role-based access control, 5 languages, and runs in the cloud or on-premises. AureonCare is based in Lohr am Main, Bavaria, Germany.',
+    'AureonCare is an all-in-one healthcare practice management platform for private practices, multi-specialty clinics and healthcare groups. It combines electronic health records (EHR), appointment scheduling with reminders and waitlists, e-prescribing with interaction checks, telehealth video visits, a patient portal, claims and revenue cycle management, analytics and CRM in a single system. It supports FHIR R4 and HL7 interoperability, role-based access control, 5 languages, and runs in the cloud or on-premises. AureonCare is developed by RAJ Technologies, based in Lohr am Main, Bavaria, Germany.',
   email: 'info@aureoncare.tech',
   phone: '+49 176 203 80706',
   phoneE164: '+4917620380706',
@@ -67,8 +68,8 @@ export const pages = [
   { path: '/resources', title: 'Free resources', priority: 0.8, summary: 'Free tools for practice leaders.' },
   { path: '/resources/revenue-leak-checklist', title: 'The Revenue Leak Checklist', priority: 0.8, summary: '15 places medical practices lose revenue between booking and payment, and how to fix each one.' },
   { path: '/resources/no-show-calculator', title: 'No-show cost calculator', priority: 0.8, summary: 'Calculate what missed appointments cost a practice per month and per year.' },
-  { path: '/about', title: 'About', priority: 0.6, summary: 'AureonCare’s story, mission and values.' },
-  { path: '/contact', title: 'Contact', priority: 0.7, summary: 'Book a demo, request a free assessment, talk to sales, partner with AureonCare or get support.' },
-  { path: '/privacy-policy', title: 'Privacy policy', priority: 0.3, summary: 'How AureonCare handles personal data under GDPR and HIPAA.' },
+  { path: '/about', title: 'About', priority: 0.6, summary: 'The story, mission and values of RAJ Technologies, the company behind AureonCare.' },
+  { path: '/contact', title: 'Contact', priority: 0.7, summary: 'Book a demo, request a free assessment, talk to sales, partner with RAJ Technologies or get support.' },
+  { path: '/privacy-policy', title: 'Privacy policy', priority: 0.3, summary: 'How RAJ Technologies handles personal data under GDPR and HIPAA.' },
   { path: '/terms-of-service', title: 'Terms of service', priority: 0.3, summary: 'Terms governing use of AureonCare.' },
 ]

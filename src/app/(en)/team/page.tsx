@@ -3,7 +3,7 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   title: 'Team',
   description:
-    'The AureonCare team.',
+    'The RAJ Technologies team behind AureonCare.',
   path: '/team',
   noindex: true,
 })
@@ -112,7 +112,7 @@ export default function Team() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-6 text-gradient-aureon">
-            The People Behind AureonCare
+            The People Behind RAJ Technologies
           </h2>
           <p className="text-xl text-gray-700 leading-relaxed">
             Our team brings together healthcare professionals, technology experts, and

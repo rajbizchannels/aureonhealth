@@ -17,9 +17,9 @@ export function shellMetadata(locale: Locale): Metadata {
       locale === 'de'
         ? ['Praxissoftware', 'Praxisverwaltungssoftware', 'digitale Patientenakte', 'Terminplanung Arztpraxis', 'Online-Terminvergabe', 'Abrechnung Arztpraxis', 'Videosprechstunde', 'Patientenportal', 'Terminausfälle', 'FHIR', 'HL7', 'DSGVO']
         : ['practice management software', 'EHR software', 'electronic health records', 'clinic management software', 'medical scheduling software', 'revenue cycle management', 'medical billing software', 'e-prescribing', 'telehealth platform', 'patient portal', 'FHIR', 'HL7', 'GDPR', 'HIPAA'],
-    authors: [{ name: site.name, url: SITE_URL }],
-    creator: site.name,
-    publisher: site.name,
+    authors: [{ name: site.company, url: SITE_URL }],
+    creator: site.company,
+    publisher: site.company,
     category: locale === 'de' ? 'Software für das Gesundheitswesen' : 'Healthcare software',
     twitter: { card: 'summary_large_image', site: '@aureoncare', creator: '@aureoncare' },
     robots: {

@@ -17,11 +17,17 @@ export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': organizationId,
-  name: site.name,
+  name: site.company,
   url: SITE_URL,
-  logo: site.logo,
-  slogan: site.tagline,
-  description: site.description,
+  description: `${site.company} is a healthcare software company in Lohr am Main, Bavaria, Germany, and the developer of ${site.name}.`,
+  // AureonCare is the company's product brand; the social profiles belong to it.
+  brand: {
+    '@type': 'Brand',
+    name: site.name,
+    logo: site.logo,
+    slogan: site.tagline,
+    sameAs: site.sameAs,
+  },
   email: site.email,
   telephone: site.phoneE164,
   address: {
@@ -40,7 +46,6 @@ export const organizationSchema = {
       availableLanguage: ['English', 'German'],
     },
   ],
-  sameAs: site.sameAs,
 }
 
 export const websiteSchema = {

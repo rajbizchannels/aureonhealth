@@ -29,7 +29,7 @@ export default function Footer({ locale }: { locale: Locale }) {
               <a href="https://www.linkedin.com/company/aureoncare" aria-label="LinkedIn" className="hover:text-aureon-amber transition-colors">
                 <FaLinkedin size={24} />
               </a>
-              <a href="https://www.instagram.com/RAJ Technologies" aria-label="Instagram" className="hover:text-aureon-amber transition-colors">
+              <a href="https://www.instagram.com/aureoncare" aria-label="Instagram" className="hover:text-aureon-amber transition-colors">
                 <FaInstagram size={24} />
               </a>
               <a href="https://www.youtube.com/@aureoncare" aria-label="YouTube" className="hover:text-aureon-amber transition-colors">
@@ -75,6 +75,7 @@ export default function Footer({ locale }: { locale: Locale }) {
                   +49 176 203 80706
                 </a>
               </li>
+              <li>RAJ Technologies</li>
               <li>97816 Lohr am Main</li>
               <li>{f.region}</li>
             </ul>

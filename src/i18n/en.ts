@@ -19,7 +19,7 @@ export const en = {
     about: {
       title: 'About Us',
       description:
-        'AureonCare builds practice management software for clinics, created by healthcare professionals and technologists. Based in Lohr am Main, Bavaria, Germany.',
+        'RAJ Technologies builds AureonCare, practice management software for clinics, with healthcare professionals and technologists. Based in Lohr am Main, Bavaria.',
     },
     contact: {
       title: 'Contact Us · Book a Demo',
@@ -224,8 +224,8 @@ export const en = {
       records: 'My medical records',
       teleTitle: 'Telehealth',
       teleSub: 'Secure video visits',
-      langTitle: '8 languages',
-      langSub: 'EN · DE · FR + 5 more',
+      langTitle: '5 languages',
+      langSub: 'EN · DE · FR · ES · AR',
     },
     network: {
       sites: ['Clinic A', 'Clinic B', 'Lab', 'Pharmacy'],
@@ -484,13 +484,13 @@ export const en = {
   },
 
   about: {
-    title: 'About AureonCare',
+    title: 'About RAJ Technologies',
     sub: 'Pioneering the future of healthcare through innovation, dedication, and excellence',
     storyTitle: 'Our Story',
     story: [
-      'AureonCare was founded with a singular vision: to transform the healthcare landscape through innovative technology and compassionate care. We recognized that healthcare providers needed better tools to deliver exceptional patient care while managing the complexities of modern medical practice.',
+      'RAJ Technologies was founded with a singular vision: to transform the healthcare landscape through innovative technology and compassionate care. We recognized that healthcare providers needed better tools to deliver exceptional patient care while managing the complexities of modern medical practice.',
       'Our journey began when a team of healthcare professionals, technologists, and visionaries came together to address the challenges they witnessed firsthand. We saw the gap between the potential of healthcare technology and the reality of daily clinical practice, and we knew we could do better.',
-      'Today, AureonCare stands at the forefront of healthcare innovation, providing comprehensive solutions that empower healthcare providers, improve patient outcomes, and streamline operations. Our commitment to excellence and innovation drives everything we do.',
+      'Today, RAJ Technologies builds AureonCare, a comprehensive solution that empowers healthcare providers, improves patient outcomes, and streamlines operations. Our commitment to excellence and innovation drives everything we do.',
     ],
     pillars: [
       { title: 'Our Vision', text: 'To be the leading healthcare technology partner, revolutionizing how care is delivered and experienced worldwide, making quality healthcare accessible to all.' },
@@ -574,6 +574,10 @@ export const en = {
       a: 'AureonCare is an all-in-one practice management platform for clinics. It brings electronic health records, appointment scheduling, e-prescribing, telehealth, a patient portal and revenue cycle management into one system, so clinical and administrative teams work from the same records.',
     },
     {
+      q: 'Who develops AureonCare?',
+      a: 'AureonCare is developed by RAJ Technologies, a healthcare software company based in Lohr am Main, Bavaria, Germany.',
+    },
+    {
       q: 'Who is AureonCare for?',
       a: 'AureonCare is built for private medical practices, multi-specialty clinics, healthcare groups with several sites, telehealth providers and ambulatory care centers. It has dedicated roles for doctors, nurses, receptionists, billing managers and administrators, plus a separate portal for patients.',
     },
@@ -613,7 +617,7 @@ export const en = {
 
   site: {
     description:
-      'AureonCare is an all-in-one healthcare practice management platform for private practices, multi-specialty clinics and healthcare groups. It combines electronic health records (EHR), appointment scheduling with reminders and waitlists, e-prescribing with interaction checks, telehealth video visits, a patient portal, claims and revenue cycle management, analytics and CRM in a single system. It supports FHIR R4 and HL7 interoperability, role-based access control, 8 languages, and runs in the cloud or on-premises. AureonCare is based in Lohr am Main, Bavaria, Germany.',
+      'AureonCare is an all-in-one healthcare practice management platform for private practices, multi-specialty clinics and healthcare groups. It combines electronic health records (EHR), appointment scheduling with reminders and waitlists, e-prescribing with interaction checks, telehealth video visits, a patient portal, claims and revenue cycle management, analytics and CRM in a single system. It supports FHIR R4 and HL7 interoperability, role-based access control, 8 languages, and runs in the cloud or on-premises. AureonCare is developed by RAJ Technologies, based in Lohr am Main, Bavaria, Germany.',
   },
 }
 

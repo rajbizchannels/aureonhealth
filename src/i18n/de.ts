@@ -22,7 +22,7 @@ export const de: Dictionary = {
     about: {
       title: 'Über uns',
       description:
-        'AureonCare entwickelt Praxissoftware für Kliniken und Praxen, gemeinsam mit Fachleuten aus Medizin und Technologie. Sitz in Lohr am Main, Bayern.',
+        'RAJ Technologies entwickelt AureonCare, Praxissoftware für Kliniken und Praxen, gemeinsam mit Fachleuten aus Medizin und Technologie. Sitz in Lohr am Main.',
     },
     contact: {
       title: 'Kontakt · Demo vereinbaren',
@@ -163,7 +163,7 @@ export const de: Dictionary = {
         hook: 'Versorgung, die Patienten',
         highlight: 'dort abholt, wo sie sind.',
         body: 'Patientenportal und sichere Videosprechstunde halten Patienten zwischen den Terminen verbunden, in ihrer eigenen Sprache.',
-        features: ['Patientenportal für Befunde & Verordnungen', 'Sichere Videosprechstunde', 'Verfügbar in 8 Sprachen'],
+        features: ['Patientenportal für Befunde & Verordnungen', 'Sichere Videosprechstunde', 'Verfügbar in 5 Sprachen'],
         cta: { label: 'Patientenerlebnis ansehen', href: site.bookingUrl },
         secondary: { label: 'Plattform entdecken', href: '/product' },
       },
@@ -227,8 +227,8 @@ export const de: Dictionary = {
       records: 'Meine Befunde',
       teleTitle: 'Video\u00ADsprechstunde', // soft hyphen so it fits the small card
       teleSub: 'Sicher & verschlüsselt',
-      langTitle: '8 Sprachen',
-      langSub: 'DE · EN · FR + 5 weitere',
+      langTitle: '5 Sprachen',
+      langSub: 'DE · EN · FR · ES · AR',
     },
     network: {
       sites: ['Praxis A', 'Praxis B', 'Labor', 'Apotheke'],
@@ -487,13 +487,13 @@ export const de: Dictionary = {
   },
 
   about: {
-    title: 'Über AureonCare',
+    title: 'Über RAJ Technologies',
     sub: 'Wir gestalten die Zukunft der Gesundheitsversorgung mit Innovation, Engagement und Qualität',
     storyTitle: 'Unsere Geschichte',
     story: [
-      'AureonCare wurde mit einer klaren Vision gegründet: die Gesundheitsversorgung durch innovative Technologie und menschliche Zuwendung zu verbessern. Wir haben erkannt, dass Praxen bessere Werkzeuge brauchen, um hervorragende Versorgung zu leisten und gleichzeitig die Komplexität des modernen Praxisalltags zu bewältigen.',
+      'RAJ Technologies wurde mit einer klaren Vision gegründet: die Gesundheitsversorgung durch innovative Technologie und menschliche Zuwendung zu verbessern. Wir haben erkannt, dass Praxen bessere Werkzeuge brauchen, um hervorragende Versorgung zu leisten und gleichzeitig die Komplexität des modernen Praxisalltags zu bewältigen.',
       'Unser Weg begann, als sich Fachleute aus Medizin und Technologie zusammentaten, um Herausforderungen anzugehen, die sie selbst erlebt hatten. Wir sahen die Lücke zwischen dem, was Gesundheitstechnologie leisten könnte, und dem Alltag in der Praxis, und wir wussten, dass es besser geht.',
-      'Heute entwickelt AureonCare umfassende Lösungen, die Praxisteams entlasten, die Versorgung verbessern und Abläufe vereinfachen. Unser Anspruch an Qualität und Innovation prägt alles, was wir tun.',
+      'Heute entwickelt RAJ Technologies mit AureonCare eine umfassende Lösung, die Praxisteams entlastet, die Versorgung verbessert und Abläufe vereinfacht. Unser Anspruch an Qualität und Innovation prägt alles, was wir tun.',
     ],
     pillars: [
       { title: 'Unsere Vision', text: 'Der führende Technologiepartner im Gesundheitswesen zu sein, der verändert, wie Versorgung geleistet und erlebt wird, und hochwertige Versorgung für alle zugänglich macht.' },
@@ -577,6 +577,10 @@ export const de: Dictionary = {
       a: 'AureonCare ist eine All-in-one-Praxissoftware für Kliniken und Praxen. Sie vereint digitale Patientenakte, Terminplanung, Verordnungen, Videosprechstunde, Patientenportal und Abrechnungsmanagement in einem System, sodass Medizin und Verwaltung mit denselben Daten arbeiten.',
     },
     {
+      q: 'Wer entwickelt AureonCare?',
+      a: 'AureonCare wird von RAJ Technologies entwickelt, einem Softwareunternehmen für das Gesundheitswesen mit Sitz in Lohr am Main, Bayern.',
+    },
+    {
       q: 'Für wen ist AureonCare gedacht?',
       a: 'AureonCare richtet sich an Arztpraxen, fachübergreifende Praxen und Kliniken, Praxisverbünde mit mehreren Standorten, Anbieter von Videosprechstunden und ambulante Versorgungszentren. Es gibt eigene Rollen für Ärztinnen und Ärzte, Pflege, Empfang, Abrechnung und Verwaltung sowie ein separates Portal für Patientinnen und Patienten.',
     },
@@ -602,7 +606,7 @@ export const de: Dictionary = {
     },
     {
       q: 'In welchen Sprachen ist AureonCare verfügbar?',
-      a: 'AureonCare ist in 8 Sprachen verfügbar: Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Chinesisch, Arabisch und Hindi.',
+      a: 'AureonCare ist in 5 Sprachen verfügbar: Deutsch, Englisch, Französisch, Spanisch und Arabisch.',
     },
     {
       q: 'Bietet AureonCare eine Videosprechstunde?',
@@ -616,6 +620,6 @@ export const de: Dictionary = {
 
   site: {
     description:
-      'AureonCare ist eine All-in-one-Praxissoftware für Arztpraxen, fachübergreifende Kliniken und Praxisverbünde. Sie vereint digitale Patientenakte, Terminplanung mit Erinnerungen und Warteliste, Verordnungen mit Wechselwirkungsprüfung, Videosprechstunde, Patientenportal, Abrechnungs- und Erlösmanagement, Analysen und CRM in einem System. AureonCare unterstützt FHIR R4 und HL7, rollenbasierte Zugriffsrechte und 8 Sprachen und läuft in der Cloud oder On-Premises. Sitz des Unternehmens ist Lohr am Main, Bayern.',
+      'AureonCare ist eine All-in-one-Praxissoftware für Arztpraxen, fachübergreifende Kliniken und Praxisverbünde. Sie vereint digitale Patientenakte, Terminplanung mit Erinnerungen und Warteliste, Verordnungen mit Wechselwirkungsprüfung, Videosprechstunde, Patientenportal, Abrechnungs- und Erlösmanagement, Analysen und CRM in einem System. AureonCare unterstützt FHIR R4 und HL7, rollenbasierte Zugriffsrechte und 5 Sprachen und läuft in der Cloud oder On-Premises. Entwickelt wird AureonCare von RAJ Technologies mit Sitz in Lohr am Main, Bayern.',
   },
 }
