@@ -76,6 +76,7 @@ export default function Footer({ locale }: { locale: Locale }) {
                 </a>
               </li>
               <li>RAJ Technologies</li>
+              <li>Ostlandstr. 35</li>
               <li>97816 Lohr am Main</li>
               <li>{f.region}</li>
             </ul>
@@ -87,8 +88,11 @@ export default function Footer({ locale }: { locale: Locale }) {
             <p>
               &copy; {new Date().getFullYear()} RAJ Technologies. {f.rights}
             </p>
-            <div className="flex gap-6">
-              {/* Legal pages are English only */}
+            <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+              <Link href={href('/impressum')} className="hover:text-aureon-amber transition-colors">
+                {f.impressum}
+              </Link>
+              {/* Privacy policy and terms are English only */}
               <Link href="/privacy-policy" hrefLang="en" className="hover:text-aureon-amber transition-colors">
                 {f.privacy}
               </Link>

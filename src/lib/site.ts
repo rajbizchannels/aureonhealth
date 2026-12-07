@@ -16,15 +16,22 @@ export const site = {
   phone: '+49 176 203 80706',
   phoneE164: '+4917620380706',
   address: {
+    street: 'Ostlandstr. 35',
     locality: 'Lohr am Main',
     postalCode: '97816',
     region: 'Bavaria',
     country: 'DE',
   },
+  // Impressum details (§ 5 DDG). The trade registration number is deliberately not published.
+  legal: {
+    form: 'Einzelunternehmen',
+    owner: 'Khadijah Mufaddal Khandwala',
+    vatId: 'DE461558924',
+  },
   logo: `${SITE_URL}/logos/aureoncare-full-logo.png`,
-  // AureonCare Insights newsletter; LinkedIn handles the actual subscription.
-  // Google Calendar booking page used by the Contact page buttons.
+  // Google Calendar booking page used by the Contact page and demo buttons.
   bookingUrl: 'https://calendar.app.google/GZvUpMgM9w8poYh5A',
+  // AureonCare Insights newsletter; LinkedIn handles the actual subscription.
   newsletterUrl: 'https://www.linkedin.com/newsletters/aureoncare-insights-7438224014591938560',
   sameAs: [
     'https://www.linkedin.com/company/aureoncare',
@@ -72,4 +79,5 @@ export const pages = [
   { path: '/contact', title: 'Contact', priority: 0.7, summary: 'Book a demo, request a free assessment, talk to sales, partner with RAJ Technologies or get support.' },
   { path: '/privacy-policy', title: 'Privacy policy', priority: 0.3, summary: 'How RAJ Technologies handles personal data under GDPR and HIPAA.' },
   { path: '/terms-of-service', title: 'Terms of service', priority: 0.3, summary: 'Terms governing use of AureonCare.' },
+  { path: '/impressum', title: 'Legal notice (Impressum)', priority: 0.3, summary: 'Legal notice for RAJ Technologies under § 5 DDG: owner, address, contact and VAT ID.' },
 ]

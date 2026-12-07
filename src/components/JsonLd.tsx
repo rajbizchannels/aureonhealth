@@ -32,11 +32,14 @@ export const organizationSchema = {
   telephone: site.phoneE164,
   address: {
     '@type': 'PostalAddress',
+    streetAddress: site.address.street,
     addressLocality: site.address.locality,
     postalCode: site.address.postalCode,
     addressRegion: site.address.region,
     addressCountry: site.address.country,
   },
+  vatID: site.legal.vatId,
+  founder: { '@type': 'Person', name: site.legal.owner },
   contactPoint: [
     {
       '@type': 'ContactPoint',

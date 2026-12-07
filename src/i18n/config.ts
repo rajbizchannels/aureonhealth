@@ -7,7 +7,7 @@ export function localePath(locale: Locale, path: string) {
   return path === '/' ? '/de' : `/de${path}`
 }
 
-// Pages that exist in both languages. Legal pages and the team page are English only.
+// Pages that exist in both languages. Privacy, terms and the team page are English only.
 export const translatedPaths = [
   '/',
   '/product',
@@ -16,6 +16,7 @@ export const translatedPaths = [
   '/resources',
   '/resources/revenue-leak-checklist',
   '/resources/no-show-calculator',
+  '/impressum',
 ]
 
 export const htmlLang: Record<Locale, string> = { en: 'en', de: 'de' }

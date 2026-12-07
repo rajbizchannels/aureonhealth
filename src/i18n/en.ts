@@ -74,6 +74,7 @@ export const en = {
     rights: 'All rights reserved.',
     privacy: 'Privacy Policy',
     terms: 'Terms of Service',
+    impressum: 'Legal notice (Impressum)',
   },
 
   newsletter: {
@@ -333,6 +334,27 @@ export const en = {
     followSub: 'Follow AureonCare for product walkthroughs, practice tips and invitations to the events where you can meet our team.',
     linkedin: 'Follow on LinkedIn',
     youtube: 'Watch on YouTube',
+  },
+
+  impressum: {
+    metaTitle: 'Legal notice (Impressum)',
+    metaDescription: 'Legal notice for RAJ Technologies, the company behind AureonCare: owner, address, contact details and VAT ID under § 5 DDG.',
+    title: 'Legal notice (Impressum)',
+    intro: 'Information under § 5 of the German Digital Services Act (DDG). AureonCare is a product of RAJ Technologies.',
+    form: 'Sole proprietorship (Einzelunternehmen)',
+    ownerLabel: 'Owner',
+    contactTitle: 'Contact',
+    phone: 'Phone',
+    email: 'Email',
+    vatTitle: 'VAT ID',
+    vatText: 'VAT identification number under § 27a of the German VAT Act (UStG):',
+    responsibleTitle: 'Responsible for content',
+    responsibleText: 'Responsible for content under § 18(2) of the German Interstate Media Treaty (MStV):',
+    disputeTitle: 'Consumer dispute resolution',
+    disputeText: 'We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.',
+    country: 'Germany',
+    germanNote: 'The German version of this legal notice is the authoritative one.',
+    germanLink: 'Read it in German',
   },
 
   breadcrumbs: {

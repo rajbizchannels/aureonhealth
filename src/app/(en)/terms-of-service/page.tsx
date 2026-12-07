@@ -555,7 +555,7 @@ export default function TermsOfServicePage() {
             </p>
             <div className="mt-4 p-5 bg-gradient-to-r from-aureon-ocean/10 to-aureon-blue/10 rounded-xl border border-aureon-ocean/20">
               <p className="font-semibold text-aureon-blue">RAJ Technologies — Legal</p>
-              <p className="text-sm mt-1">97816 Lohr am Main, Bavaria, Germany</p>
+              <p className="text-sm mt-1">Ostlandstr. 35, 97816 Lohr am Main, Bavaria, Germany</p>
               <p className="text-sm mt-1">
                 Email:{' '}
                 <a href="mailto:info@aureoncare.tech" className="text-aureon-ocean underline">

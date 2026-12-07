@@ -77,6 +77,7 @@ export const de: Dictionary = {
     rights: 'Alle Rechte vorbehalten.',
     privacy: 'Datenschutzerklärung (Englisch)',
     terms: 'Nutzungsbedingungen (Englisch)',
+    impressum: 'Impressum',
   },
 
   newsletter: {
@@ -336,6 +337,27 @@ export const de: Dictionary = {
     followSub: 'Folgen Sie AureonCare für Produkt-Rundgänge, Praxis-Tipps und Einladungen zu Veranstaltungen, auf denen Sie unser Team treffen.',
     linkedin: 'Auf LinkedIn folgen',
     youtube: 'Auf YouTube ansehen',
+  },
+
+  impressum: {
+    metaTitle: 'Impressum',
+    metaDescription: 'Impressum von RAJ Technologies, dem Unternehmen hinter AureonCare: Inhaber, Anschrift, Kontakt und Umsatzsteuer-ID gemäß § 5 DDG.',
+    title: 'Impressum',
+    intro: 'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG). AureonCare ist ein Produkt von RAJ Technologies.',
+    form: 'Einzelunternehmen',
+    ownerLabel: 'Inhaber/in',
+    contactTitle: 'Kontakt',
+    phone: 'Telefon',
+    email: 'E-Mail',
+    vatTitle: 'Umsatzsteuer-ID',
+    vatText: 'Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:',
+    responsibleTitle: 'Verantwortlich für den Inhalt',
+    responsibleText: 'Verantwortlich für den Inhalt nach § 18 Abs. 2 Medienstaatsvertrag (MStV):',
+    disputeTitle: 'Verbraucherstreitbeilegung',
+    disputeText: 'Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.',
+    country: 'Deutschland',
+    germanNote: '',
+    germanLink: '',
   },
 
   breadcrumbs: {
